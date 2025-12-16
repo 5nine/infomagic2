@@ -1,0 +1,7 @@
+{
+  "slideshowInterval": 5,
+  "calendar": {
+    "calendarId": "sv.swedish#holiday@group.v.calendar.google.com",
+    "view": "AGENDA"
+  }
+}

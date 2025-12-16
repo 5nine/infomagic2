@@ -1,0 +1,13 @@
+[Unit]
+Description=InfoMagic2 Backend
+After=network.target
+
+[Service]
+ExecStart=/usr/bin/node /home/pi/infomagic2/backend/server.js
+WorkingDirectory=/home/pi/infomagic2/backend
+Restart=always
+User=pi
+Environment=NODE_ENV=production
+
+[Install]
+WantedBy=multi-user.target
